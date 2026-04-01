@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Service - AutoCare</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-car"></i>
+                <span>AutoCare</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="booking.html" class="active">Booking</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Book Your Service</h1>
+        <p>Schedule an appointment with us today</p>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="booking-section">
+        <div class="container">
+            <div class="booking-container">
+                <div class="booking-form fade-in">
+                    <h2>Service Booking Form</h2>
+                    <form id="bookingForm">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required placeholder="Enter your email address">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number (India) *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="+91 10-digit mobile number" pattern="[6-9]\d{9}" maxlength="10">
+                            <small>Enter 10-digit Indian mobile number (starts with 6-9)</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="carModel">Car Model *</label>
+                            <input type="text" id="carModel" name="carModel" required placeholder="E.g., Toyota Altis 2022">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">Select Service *</label>
+                            <select id="service" name="service" required>
+                                <option value="">Choose a service</option>
+                                <option value="Regular Maintenance">Regular Maintenance</option>
+                                <option value="Brake Servicing">Brake Servicing</option>
+                                <option value="Engine Diagnostics">Engine Diagnostics</option>
+                                <option value="Tire Servicing">Tire Servicing</option>
+                                <option value="Warranty Service">Warranty Service</option>
+                                <option value="Comprehensive Maintenance">Comprehensive Maintenance</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="date">Preferred Date *</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="time">Preferred Time *</label>
+                            <select id="time" name="time" required>
+                                <option value="">Select a time slot</option>
+                                <option value="09:00">09:00 AM</option>
+                                <option value="10:00">10:00 AM</option>
+                                <option value="11:00">11:00 AM</option>
+                                <option value="12:00">12:00 PM</option>
+                                <option value="13:00">01:00 PM</option>
+                                <option value="14:00">02:00 PM</option>
+                                <option value="15:00">03:00 PM</option>
+                                <option value="16:00">04:00 PM</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="description">Additional Information</label>
+                            <textarea id="description" name="description" rows="4" placeholder="Describe any issues or special requirements"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Book Appointment</button>
+                    </form>
+                </div>
+
+                <div class="booking-info fade-in" style="animation-delay: 0.2s;">
+                    <div class="info-card">
+                        <h3>Why Book With Us?</h3>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> Easy Online Booking</li>
+                            <li><i class="fas fa-check-circle"></i> Quick Service Turnaround</li>
+                            <li><i class="fas fa-check-circle"></i> Expert Technicians</li>
+                            <li><i class="fas fa-check-circle"></i> Quality Guaranteed</li>
+                            <li><i class="fas fa-check-circle"></i> Transparent Pricing</li>
+                        </ul>
+                    </div>
+
+                    <div class="info-card">
+                        <h3>Contact Information</h3>
+                        <p><i class="fas fa-phone"></i> <strong>Phone:</strong> +91 (11) 4231-5789</p>
+                        <p><i class="fas fa-envelope"></i> <strong>Email:</strong> booking@autocare.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> <strong>Address:</strong> 123 Service Avenue, New Delhi, India</p>
+                        <p><i class="fas fa-clock"></i> <strong>Hours:</strong></p>
+                        <ul style="margin-left: 20px;">
+                            <li>Monday - Friday: 8:00 AM - 7:00 PM</li>
+                            <li>Saturday: 9:00 AM - 5:00 PM</li>
+                            <li>Sunday: 10:00 AM - 3:00 PM</li>
+                        </ul>
+                    </div>
+
+                    <div class="info-card">
+                        <h3>Service Packages</h3>
+                        <ul>
+                            <li>Basic Package - ₹4,999</li>
+                            <li>Premium Package - ₹8,999</li>
+                            <li>Deluxe Package - ₹14,999</li>
+                        </ul>
+                        <a href="services.html" class="btn btn-secondary">View All Services</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Message -->
+    <div id="successMessage" class="success-message">
+        <i class="fas fa-check-circle"></i>
+        <h3>Booking Confirmed!</h3>
+        <p>We will contact you shortly to confirm your appointment.</p>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AutoCare</h3>
+                    <p>Professional car service center dedicated to keeping your vehicle in perfect condition.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Regular Maintenance</a></li>
+                        <li><a href="services.html">Oil Change</a></li>
+                        <li><a href="services.html">Tire Service</a></li>
+                        <li><a href="services.html">Battery Service</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@autocare.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Main Street, City, State</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 AutoCare. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
